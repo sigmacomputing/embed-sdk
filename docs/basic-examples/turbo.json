@@ -1,4 +1,0 @@
-{
-  "extends": ["//"],
-  "tasks": { "build": { "env": ["EMBED_SECRET", "EMBED_CLIENT_ID"] } }
-}
